@@ -1,0 +1,45 @@
+# Maven build output
+target/
+
+# Logs
+logs/
+*.log
+
+# Generated automation reports
+reports/
+
+# Allure runtime and generated reports
+.allure/
+Allure-Reports/
+allure-results/
+allure-report/
+
+# TestNG generated reports
+test-output/
+
+# Generated screenshots
+screenshots/
+
+# Eclipse settings
+.classpath
+.project
+.settings/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private login test data containing real credentials
+testData/LoginTestCases.xlsx
+testData/LoginTestCases_backup.xlsx
+
+# Temporary source-code and configuration backups
+*.before-*
+*.backup
+*.backu
+*.pre-*
