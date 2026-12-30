@@ -37,7 +37,10 @@ pipeline {
 
                 echo 'Checking Java and Maven configuration'
                 bat 'java -version'
-                bat 'mvn -version'
+                bat 'mvn -version' 
+                bat 'whoami'
+                bat 'echo TEMP=%TEMP%'
+                bat 'echo USERPROFILE=%USERPROFILE%'
             }
         }
 
